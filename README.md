@@ -1,8 +1,6 @@
-# family-doctor-disease-prediction
+# disease-prediction-ml
 
 Final-year undergraduate group project (2023): a Flask web app that predicts the likelihood of diabetes, breast cancer, heart disease, kidney disease and liver disease from form inputs, and COVID-19 from a chest X-ray image.
-
-This is the primary copy of the project. [Final-Year-Project](https://github.com/invincible2511/Final-Year-Project) holds an earlier upload of the same code.
 
 The project is adapted from [Medibuddy: Smart Disease Predictor](https://github.com/kanchitank/Medibuddy-Smart-Disease-Predictor) by Kanchi Tank (MIT License, see `LICENSE`). The team (Ajinkya, Pratik, Dhiraj, Vaibhav) replaced its malaria and pneumonia predictors with a COVID-19 X-ray predictor, retrained the diabetes, heart, kidney and liver models, and reworked the site as "Family Doctor".
 
